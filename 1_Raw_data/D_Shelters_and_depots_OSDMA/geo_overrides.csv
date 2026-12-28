@@ -1,0 +1,4 @@
+district,name,lat,lon,source
+Baleshwar,Bampada,21.5082981,86.8772034,"OSM Nominatim bounded search within Baleshwar district viewbox (86.3,21.2,87.5,21.95), administrative boundary object 'Bampada, Baleshwar, Odisha, India', retrieved 2026-07-25; both bulk geocoders returned NOT_FOUND/mis-match for this unit"
+Puri,Sadar,19.8494747,85.8772470,"OSM Nominatim bounded search within Puri district viewbox (85.4,19.6,86.3,20.2): administrative object Sadar, Puri, Odisha 752002, retrieved 2026-07-25; bulk geocoder had matched a Sadar ~70 km north outside Puri district"
+Baleshwar,Balaramgadi Marine,21.4713323,87.0556185,"OSM Nominatim bounded search within Baleshwar coastal viewbox (86.7,21.2,87.3,21.7): administrative object Balaramgadi Marine, Baleshwar 756025, retrieved 2026-07-26; bulk geocode placed the unit offshore in the Bay of Bengal (snap 30.5 km)"
