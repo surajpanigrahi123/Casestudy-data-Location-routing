@@ -1,0 +1,14 @@
+Field,Label,Value
+created,Created,2020-06-10T13:02:11.233091
+description,Description,"Cyclone Amphan flood detected water for Bangladesh and India (20-31 May, 2020)"
+format,File Format,GeoTIFF
+download_url,Download URL,https://data.humdata.org/dataset/4b05abad-410b-4323-b906-e8808146b5d5/resource/407e70ce-5a5f-40a5-b418-967e846f5e06/download/amphan_flood_total_all.tif
+id,Resource ID,407e70ce-5a5f-40a5-b418-967e846f5e06
+last_modified,Updated,2020-06-10T13:02:10.822064
+metadata_modified,Metadata Updated,2024-12-02T10:11:25.994765
+microdata,Microdata,False
+dataset_id,Dataset ID,4b05abad-410b-4323-b906-e8808146b5d5
+resource_type,Resource Type,file.upload
+name,Resource Name,amphan_flood_total_all.tif
+mimetype,MIME Type,image/tiff
+size,Size,18.7M
