@@ -1,0 +1,4 @@
+pdc_id,name,lat,lon,fixed_cost,capacity_units,capacity_provenance
+PDC1,Bhubaneswar,20.29,85.82,20000.0,1000000.0,Initial estimate for the three state warehouses; the model uses PDC_candidates_39_MODEL_INPUT.csv.
+PDC2,Cuttack,20.46,85.88,20000.0,1000000.0,Initial estimate for the three state warehouses; the model uses PDC_candidates_39_MODEL_INPUT.csv.
+PDC3,Paradeep Port,20.26,86.67,20000.0,1000000.0,Initial estimate for the three state warehouses; the model uses PDC_candidates_39_MODEL_INPUT.csv.
